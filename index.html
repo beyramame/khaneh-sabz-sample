@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>خانه‌سبز | نسخهٔ اولیهٔ کاتالوگ لوازم خانه (نمونهٔ فرضی)</title>
+<title>خانه‌سبز | کاتالوگ لوازم خانه و آشپزخانه</title>
 <style>
 @font-face {
   font-family: "Vazirmatn";
@@ -30,9 +30,6 @@
   --border: #D9E1DB;
   --ink: #1B241F;
   --muted: #4E5D55;
-  --addon-bg: #FBF6EC;
-  --addon-border: #E2CCA4;
-  --addon-ink: #724610;
   --radius: 14px;
   --radius-sm: 10px;
 }
@@ -70,10 +67,7 @@ a {
   text-decoration: none;
 }
 
-button,
-input,
-select,
-textarea {
+button {
   font: inherit;
   letter-spacing: 0;
 }
@@ -91,37 +85,6 @@ h1, h2, h3 {
   width: min(1120px, 100%);
   margin-inline: auto;
   padding-inline: 16px;
-}
-
-/* Top demo strip */
-.demo-strip {
-  background-color: var(--primary);
-  color: #F6F7F4;
-  font-size: 0.875rem;
-  line-height: 1.7;
-  padding-block: 8px;
-}
-
-.demo-strip-inner {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 8px 14px;
-}
-
-.demo-badge {
-  display: inline-block;
-  background-color: #FAF6EC;
-  color: var(--primary);
-  font-weight: 700;
-  font-size: 0.8125rem;
-  padding: 2px 10px;
-  border-radius: 999px;
-  white-space: nowrap;
-}
-
-.demo-strip-note {
-  color: #E3EDE7;
 }
 
 /* Header */
@@ -535,215 +498,44 @@ h1, h2, h3 {
 }
 
 .card-actions {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 8px;
+  display: flex;
   padding-top: 4px;
 }
 
 .card-actions .btn {
-  padding: 9px 10px;
-  font-size: 0.875rem;
-}
-
-/* Add-on Order Form Section */
-.addon-section {
-  padding-block: 12px 36px;
-}
-
-.addon-card {
-  background-color: var(--surface);
-  border: 2px solid var(--addon-border);
-  border-radius: var(--radius);
-  padding: clamp(20px, 4vw, 32px);
-}
-
-.addon-header {
-  margin-bottom: 18px;
-}
-
-.addon-badge {
-  display: inline-block;
-  background-color: var(--addon-bg);
-  color: var(--addon-ink);
-  border: 1px solid var(--addon-border);
-  font-size: 0.8125rem;
-  font-weight: 700;
-  padding: 3px 12px;
-  border-radius: 999px;
-  margin-bottom: 10px;
-}
-
-.addon-notice {
-  background-color: var(--addon-bg);
-  border: 1px solid var(--addon-border);
-  border-radius: var(--radius-sm);
-  padding: 12px 14px;
-  font-size: 0.9rem;
-  color: var(--addon-ink);
-  margin-bottom: 20px;
-}
-
-.order-form {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 16px;
-}
-
-.form-field {
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-  min-width: 0;
-}
-
-.form-field--full {
-  grid-column: 1 / -1;
-}
-
-.form-field label {
-  font-size: 0.9375rem;
-  font-weight: 700;
-  color: var(--ink);
-}
-
-.req {
-  color: #B42318;
-}
-
-.form-field input,
-.form-field select,
-.form-field textarea {
   width: 100%;
-  min-width: 0;
-  padding: 10px 12px;
-  border: 1px solid #C5D0C8;
-  border-radius: var(--radius-sm);
-  background-color: #FFFFFF;
-  color: var(--ink);
-  font-size: 0.9375rem;
-  line-height: 1.6;
-  text-align: start;
-}
-
-.form-field input[type="tel"] {
-  direction: ltr;
-  text-align: end;
-}
-
-.form-field input:focus,
-.form-field select:focus,
-.form-field textarea:focus {
-  outline: 2px solid var(--primary);
-  border-color: var(--primary);
-}
-
-.form-actions {
-  grid-column: 1 / -1;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 12px 18px;
-}
-
-.form-hint {
+  padding: 9px 12px;
   font-size: 0.875rem;
-  color: var(--muted);
-}
-
-.form-feedback {
-  margin-top: 16px;
-  padding: 14px 16px;
-  border-radius: var(--radius-sm);
-  font-size: 0.9375rem;
-}
-
-.form-feedback--success {
-  background-color: var(--primary-tint);
-  border: 1px solid #A8C9B5;
-  color: #14382A;
-}
-
-.form-feedback--error {
-  background-color: #FEF3F2;
-  border: 1px solid #F4B9B3;
-  color: #7A271A;
-}
-
-.feedback-summary {
-  margin-top: 10px;
-  padding-top: 10px;
-  border-top: 1px dashed #9FC2AD;
-  display: grid;
-  gap: 4px;
-  font-size: 0.875rem;
-}
-
-.btn-reset-demo {
-  margin-top: 12px;
-  background-color: var(--surface);
-  color: var(--primary);
-  border: 1px solid var(--primary);
-  border-radius: 8px;
-  padding: 6px 12px;
-  font-size: 0.875rem;
-  font-weight: 700;
-  cursor: pointer;
 }
 
 /* Footer */
 .site-footer {
   background-color: var(--surface);
   border-top: 1px solid var(--border);
-  padding-block: 28px;
-  font-size: 0.9rem;
+  padding-block: 24px;
+  font-size: 0.875rem;
   color: var(--muted);
 }
 
-.footer-grid {
-  display: grid;
-  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1.2fr);
-  gap: 20px 28px;
-  padding-bottom: 18px;
-  border-bottom: 1px solid var(--border);
+.footer-note {
+  background-color: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 14px 18px;
+  line-height: 1.85;
 }
 
-.footer-heading {
-  font-size: 1rem;
+.footer-note strong {
   color: var(--ink);
-  margin-bottom: 8px;
-}
-
-.footer-points {
-  margin: 0;
-  padding-inline-start: 1.25rem;
-  display: grid;
-  gap: 6px;
-}
-
-.footer-bottom {
-  padding-top: 14px;
-  font-size: 0.85rem;
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  gap: 8px 16px;
 }
 
 @media (max-width: 820px) {
-  .intro-card,
-  .footer-grid {
+  .intro-card {
     grid-template-columns: 1fr;
   }
 }
 
 @media (max-width: 600px) {
-  .order-form {
-    grid-template-columns: 1fr;
-  }
-  .card-actions {
-    grid-template-columns: 1fr;
-  }
   .header-inner {
     justify-content: center;
     text-align: center;
@@ -759,13 +551,6 @@ h1, h2, h3 {
 </head>
 <body>
 
-<div class="demo-strip" role="note">
-  <div class="container demo-strip-inner">
-    <span class="demo-badge">نمونهٔ فرضی برای نمایش خدمت</span>
-    <span class="demo-strip-note">فروشگاه «خانه‌سبز»، قیمت‌ها و اطلاعات تماس واقعی نیستند و برای نمایش تبدیل کاتالوگ به وب‌سایت ساخته شده‌اند.</span>
-  </div>
-</div>
-
 <header class="site-header">
   <div class="container header-inner">
     <a href="#intro" class="brand">
@@ -777,13 +562,12 @@ h1, h2, h3 {
 </svg>
       <span class="brand-text">
         <strong class="brand-name">خانه‌سبز</strong>
-        <span class="brand-sub">لوازم کاربردی خانه و آشپزخانه (نمونهٔ فرضی)</span>
+        <span class="brand-sub">لوازم کاربردی خانه و آشپزخانه</span>
       </span>
     </a>
     <nav class="main-nav" aria-label="بخش‌های صفحه">
       <a href="#intro" class="nav-link">معرفی</a>
       <a href="#catalog" class="nav-link">محصولات</a>
-      <a href="#order-addon" class="nav-link">فرم سفارش (افزودنی)</a>
     </nav>
   </div>
 </header>
@@ -793,32 +577,32 @@ h1, h2, h3 {
     <div class="container">
       <div class="intro-card">
         <div>
-          <span class="eyebrow">نسخهٔ اولیهٔ سایت کاتالوگ · برگرفته از کاتالوگ منبع ۵ قلمی</span>
+          <span class="eyebrow">کاتالوگ آنلاین لوازم خانه و آشپزخانه</span>
           <h1 class="intro-title">کاتالوگ لوازم خانه و آشپزخانهٔ «خانه‌سبز»</h1>
-          <p class="intro-text">در فروشگاه فرضی «خانه‌سبز» مجموعه‌ای کوچک از لوازم کاربردی خانه، نظم‌دهنده‌های کابینت، ظروف سرو و منسوجات پارچه‌ای عرضه می‌شود. این صفحه نسخهٔ اولیهٔ کاتالوگ وب است که از روی کاتالوگ منبع ۵ قلمی برای مرور آسان مشخصات و قیمت‌ها ساخته شده است.</p>
+          <p class="intro-text">در فروشگاه «خانه‌سبز» مجموعه‌ای از لوازم کاربردی خانه، نظم‌دهنده‌های کابینت، ظروف سرو و منسوجات پارچه‌ای عرضه می‌شود. در این صفحه می‌توانید مشخصات، ابعاد و قیمت ۵ قلم محصول منتخب را بر اساس دسته‌بندی ببینید و برای استعلام موجودی تماس بگیرید.</p>
           <div class="intro-actions">
-            <a href="#catalog" class="btn btn-primary">مشاهدهٔ ۵ قلم محصول</a>
-            <a href="#order-addon" class="btn btn-outline">آزمایش فرم سفارش (افزودنی)</a>
+            <a href="#catalog" class="btn btn-primary">مشاهدهٔ محصولات</a>
+            <a href="tel:02100000000" class="btn btn-outline">تماس با فروشگاه</a>
           </div>
         </div>
-        <aside class="intro-facts" aria-label="خلاصهٔ اطلاعات نمونه">
-          <h2 class="facts-title">مشخصات این نمونهٔ پایه</h2>
+        <aside class="intro-facts" aria-label="خلاصهٔ اطلاعات فروشگاه">
+          <h2 class="facts-title">اطلاعات فروشگاه و کاتالوگ</h2>
           <div class="facts-list">
             <div class="fact-row">
-              <span class="fact-label">کسب‌وکار فرضی:</span>
-              <span class="fact-val">فروشگاه خانه‌سبز</span>
+              <span class="fact-label">فروشگاه:</span>
+              <span class="fact-val">خانه‌سبز</span>
             </div>
             <div class="fact-row">
               <span class="fact-label">تعداد اقلام کاتالوگ:</span>
               <span class="fact-val">۵ قلم در ۳ دسته‌بندی</span>
             </div>
             <div class="fact-row">
-              <span class="fact-label">شمارهٔ تماس نمونه:</span>
-              <a href="tel:02100000000" class="fact-val fact-link" dir="ltr">۰۲۱-۰۰۰۰۰۰۰۰</a>
+              <span class="fact-label">واحد قیمت‌ها:</span>
+              <span class="fact-val">تومان</span>
             </div>
             <div class="fact-row">
-              <span class="fact-label">هاست و دامنه:</span>
-              <span class="fact-val">بر عهدهٔ مشتری</span>
+              <span class="fact-label">شمارهٔ تماس:</span>
+              <a href="tel:02100000000" class="fact-val fact-link" dir="ltr">۰۲۱-۰۰۰۰۰۰۰۰</a>
             </div>
           </div>
         </aside>
@@ -876,8 +660,7 @@ h1, h2, h3 {
       <strong class="price-value">۶۸۰٬۰۰۰ تومان</strong>
     </div>
     <div class="card-actions">
-      <a href="#order-addon" class="btn btn-primary js-select-product" data-product-name="ست سه‌عددی بانکهٔ شیشه‌ای با درپوش بامبو">سفارش این قلم</a>
-      <a href="tel:02100000000" class="btn btn-outline" title="لینک تماس نمونه با شمارهٔ غیرواقعی">تماس (نمونه)</a>
+      <a href="tel:02100000000" class="btn btn-outline">تماس برای استعلام</a>
     </div>
   </div>
 </article><article class="product-card" id="item-2" data-category="kitchen-org">
@@ -911,8 +694,7 @@ h1, h2, h3 {
       <strong class="price-value">۴۲۰٬۰۰۰ تومان</strong>
     </div>
     <div class="card-actions">
-      <a href="#order-addon" class="btn btn-primary js-select-product" data-product-name="سبد نظم‌دهندهٔ بافت حصیری مستطیلی">سفارش این قلم</a>
-      <a href="tel:02100000000" class="btn btn-outline" title="لینک تماس نمونه با شمارهٔ غیرواقعی">تماس (نمونه)</a>
+      <a href="tel:02100000000" class="btn btn-outline">تماس برای استعلام</a>
     </div>
   </div>
 </article><article class="product-card" id="item-3" data-category="serving">
@@ -948,8 +730,7 @@ h1, h2, h3 {
       <strong class="price-value">۹۵۰٬۰۰۰ تومان</strong>
     </div>
     <div class="card-actions">
-      <a href="#order-addon" class="btn btn-primary js-select-product" data-product-name="سینی سرو چوبی لبه‌دار با دستهٔ برنجی">سفارش این قلم</a>
-      <a href="tel:02100000000" class="btn btn-outline" title="لینک تماس نمونه با شمارهٔ غیرواقعی">تماس (نمونه)</a>
+      <a href="tel:02100000000" class="btn btn-outline">تماس برای استعلام</a>
     </div>
   </div>
 </article><article class="product-card" id="item-4" data-category="serving">
@@ -989,8 +770,7 @@ h1, h2, h3 {
       <strong class="price-value">۵۴۰٬۰۰۰ تومان</strong>
     </div>
     <div class="card-actions">
-      <a href="#order-addon" class="btn btn-primary js-select-product" data-product-name="قوری پیرکس دمنوش با صافی استیل">سفارش این قلم</a>
-      <a href="tel:02100000000" class="btn btn-outline" title="لینک تماس نمونه با شمارهٔ غیرواقعی">تماس (نمونه)</a>
+      <a href="tel:02100000000" class="btn btn-outline">تماس برای استعلام</a>
     </div>
   </div>
 </article><article class="product-card" id="item-5" data-category="textiles">
@@ -1027,52 +807,10 @@ h1, h2, h3 {
       <strong class="price-value">۳۱۰٬۰۰۰ تومان</strong>
     </div>
     <div class="card-actions">
-      <a href="#order-addon" class="btn btn-primary js-select-product" data-product-name="ست دوعددی حولهٔ آشپزخانهٔ کتان و پنبه">سفارش این قلم</a>
-      <a href="tel:02100000000" class="btn btn-outline" title="لینک تماس نمونه با شمارهٔ غیرواقعی">تماس (نمونه)</a>
+      <a href="tel:02100000000" class="btn btn-outline">تماس برای استعلام</a>
     </div>
   </div>
 </article>
-      </div>
-    </div>
-  </section>
-
-  <section id="order-addon" class="addon-section">
-    <div class="container">
-      <div class="addon-card">
-        <div class="addon-header">
-          <span class="addon-badge">افزودنی خدمت: فرم سفارش ساده (خارج از نسخهٔ پایه)</span>
-          <h2 class="section-title">فرم سفارش ساده (نمایشی)</h2>
-        </div>
-        <div class="addon-notice" role="note">
-          این فرم جزو افزودنی خدمت است و در نسخهٔ پایهٔ کاتالوگ قرار ندارد. درگاه پرداخت آنلاین وجود ندارد و هنگام ثبت فرم هیچ اطلاعاتی ارسال یا ذخیره نمی‌شود؛ فقط یک پیام نمایشی نشان داده می‌شود.
-        </div>
-
-        <form id="demo-order-form" class="order-form" novalidate>
-          <div class="form-field">
-            <label for="order-name">نام <span class="req">*</span></label>
-            <input id="order-name" name="name" type="text" autocomplete="name" placeholder="مثلاً مریم احمدی (فرضی)" required>
-          </div>
-          <div class="form-field">
-            <label for="order-phone">شماره تماس <span class="req">*</span></label>
-            <input id="order-phone" name="phone" type="tel" inputmode="tel" dir="ltr" placeholder="۰۹۰۰۰۰۰۰۰۰۰" required>
-          </div>
-          <div class="form-field form-field--full">
-            <label for="order-item">قلم انتخابی <span class="req">*</span></label>
-            <select id="order-item" name="product" required>
-              <option value="">یک قلم را انتخاب کنید…</option><option value="ست سه‌عددی بانکهٔ شیشه‌ای با درپوش بامبو">ست سه‌عددی بانکهٔ شیشه‌ای با درپوش بامبو (۶۸۰٬۰۰۰ تومان)</option><option value="سبد نظم‌دهندهٔ بافت حصیری مستطیلی">سبد نظم‌دهندهٔ بافت حصیری مستطیلی (۴۲۰٬۰۰۰ تومان)</option><option value="سینی سرو چوبی لبه‌دار با دستهٔ برنجی">سینی سرو چوبی لبه‌دار با دستهٔ برنجی (۹۵۰٬۰۰۰ تومان)</option><option value="قوری پیرکس دمنوش با صافی استیل">قوری پیرکس دمنوش با صافی استیل (۵۴۰٬۰۰۰ تومان)</option><option value="ست دوعددی حولهٔ آشپزخانهٔ کتان و پنبه">ست دوعددی حولهٔ آشپزخانهٔ کتان و پنبه (۳۱۰٬۰۰۰ تومان)</option>
-            </select>
-          </div>
-          <div class="form-field form-field--full">
-            <label for="order-note">توضیح</label>
-            <textarea id="order-note" name="note" rows="3" placeholder="توضیح دلخواه دربارهٔ تعداد، رنگ یا هماهنگی تماس (نمایشی)…"></textarea>
-          </div>
-          <div class="form-actions">
-            <button type="submit" class="btn btn-primary">ثبت سفارش نمایشی</button>
-            <span class="form-hint">بدون درگاه پرداخت · بدون ارسال واقعی اطلاعات</span>
-          </div>
-        </form>
-
-        <div id="form-feedback" class="form-feedback" role="status" aria-live="polite" hidden></div>
       </div>
     </div>
   </section>
@@ -1080,26 +818,10 @@ h1, h2, h3 {
 
 <footer class="site-footer">
   <div class="container">
-    <div class="footer-grid">
-      <div>
-        <h2 class="footer-heading">دربارهٔ این نمونهٔ نمایشی</h2>
-        <p>
-          این وب‌سایت از روی یک کاتالوگ چاپی و فایل <bdi dir="ltr">PDF</bdi> فرضی برای فروشگاه لوازم خانهٔ «خانه‌سبز» ساخته شده است تا خروجی خدمت «ساخت نسخهٔ اولیهٔ سایت کاتالوگ فارسی از فایل <bdi dir="ltr">PDF</bdi>» در انجام‌می‌دم نمایش داده شود.
-        </p>
-      </div>
-      <div>
-        <h2 class="footer-heading">محدودهٔ نسخهٔ پایه و نکات تحویل</h2>
-        <ul class="footer-points">
-          <li>نسخهٔ پایه شامل صفحهٔ معرفی و حداکثر ۵ قلم محصول است.</li>
-          <li>تهیهٔ هاست و دامنه بر عهدهٔ مشتری است.</li>
-          <li>فرم سفارش سادهٔ بالا جزو افزودنی خدمت است و در این نمونه فقط پیام نمایشی نشان می‌دهد.</li>
-        </ul>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <span>برند «خانه‌سبز»، اقلام و شمارهٔ تماس <bdi dir="ltr">۰۲۱-۰۰۰۰۰۰۰۰</bdi> کاملاً فرضی هستند.</span>
-      <span>تک‌فایل بدون لینک خارجی · راست‌چین فارسی</span>
-    </div>
+    <p class="footer-note" role="note">
+      <strong>یادداشت نمونه:</strong>
+      برند «خانه‌سبز»، محصولات، قیمت‌ها و شمارهٔ تماس (<bdi dir="ltr">۰۲۱-۰۰۰۰۰۰۰۰</bdi>) نمونهٔ فرضی برای نمایش خروجی خدمت هستند. این صفحه فقط نسخهٔ پایهٔ خدمت (صفحهٔ معرفی و کاتالوگ تا ۵ قلم محصول) را نشان می‌دهد و درگاه پرداخت ندارد؛ تهیهٔ هاست و دامنه بر عهدهٔ مشتری است. فرم سفارش و فایل‌های <bdi dir="ltr">Word</bdi> و <bdi dir="ltr">PowerPoint</bdi> افزودنی‌های جداگانه‌ای هستند و در این نمونهٔ پایه گنجانده نشده‌اند.
+    </p>
   </div>
 </footer>
 
@@ -1110,12 +832,6 @@ h1, h2, h3 {
   var filterButtons = document.querySelectorAll(".cat-btn");
   var productCards = document.querySelectorAll(".product-card");
   var filterStatus = document.getElementById("filter-status");
-  var orderSelect = document.getElementById("order-item");
-  var nameInput = document.getElementById("order-name");
-  var phoneInput = document.getElementById("order-phone");
-  var noteInput = document.getElementById("order-note");
-  var orderForm = document.getElementById("demo-order-form");
-  var feedbackBox = document.getElementById("form-feedback");
 
   var persianDigits = "۰۱۲۳۴۵۶۷۸۹";
   function toPersianDigits(num) {
@@ -1153,109 +869,6 @@ h1, h2, h3 {
       }
     });
   });
-
-  document.querySelectorAll(".js-select-product").forEach(function (link) {
-    link.addEventListener("click", function () {
-      var productName = link.getAttribute("data-product-name");
-      if (productName && orderSelect) {
-        orderSelect.value = productName;
-      }
-      window.setTimeout(function () {
-        if (nameInput && document.activeElement !== nameInput) {
-          nameInput.focus({ preventScroll: true });
-        }
-      }, 250);
-    });
-  });
-
-  function clearFeedback() {
-    feedbackBox.hidden = true;
-    feedbackBox.className = "form-feedback";
-    feedbackBox.textContent = "";
-  }
-
-  function showError(msg) {
-    feedbackBox.hidden = false;
-    feedbackBox.className = "form-feedback form-feedback--error";
-    feedbackBox.textContent = msg;
-  }
-
-  function showDemoSuccess(customerName, customerPhone, productName, noteText) {
-    feedbackBox.hidden = false;
-    feedbackBox.className = "form-feedback form-feedback--success";
-    feedbackBox.textContent = "";
-
-    var title = document.createElement("strong");
-    title.textContent = "پیام نمایشی: سفارش نمونه ثبت ظاهری شد.";
-
-    var lead = document.createElement("p");
-    lead.style.marginTop = "6px";
-    lead.textContent =
-      "این بخش صرفاً جنبهٔ نمایشی دارد؛ هیچ اطلاعاتی به سرور ارسال نشد و درگاه پرداخت فعال نیست.";
-
-    var summary = document.createElement("div");
-    summary.className = "feedback-summary";
-
-    var rows = [
-      ["نام ثبت‌شده", customerName],
-      ["شماره تماس", customerPhone],
-      ["قلم انتخابی", productName],
-      ["توضیح", noteText ? noteText : "بدون توضیح"]
-    ];
-
-    rows.forEach(function (pair) {
-      var row = document.createElement("div");
-      var k = document.createElement("strong");
-      k.textContent = pair[0] + ": ";
-      var v = document.createElement("span");
-      v.textContent = pair[1];
-      row.appendChild(k);
-      row.appendChild(v);
-      summary.appendChild(row);
-    });
-
-    var resetBtn = document.createElement("button");
-    resetBtn.type = "button";
-    resetBtn.className = "btn-reset-demo";
-    resetBtn.textContent = "پاک کردن و آزمایش دوباره";
-    resetBtn.addEventListener("click", function () {
-      orderForm.reset();
-      clearFeedback();
-    });
-
-    feedbackBox.appendChild(title);
-    feedbackBox.appendChild(lead);
-    feedbackBox.appendChild(summary);
-    feedbackBox.appendChild(resetBtn);
-  }
-
-  if (orderForm) {
-    orderForm.addEventListener("submit", function (event) {
-      event.preventDefault();
-      var nameVal = nameInput.value.trim();
-      var phoneVal = phoneInput.value.trim();
-      var itemVal = orderSelect.value.trim();
-      var noteVal = noteInput.value.trim();
-
-      if (!nameVal) {
-        showError("لطفاً نام خود را (به‌صورت آزمایشی) وارد کنید.");
-        nameInput.focus();
-        return;
-      }
-      if (!phoneVal) {
-        showError("لطفاً یک شماره تماس نمونه وارد کنید.");
-        phoneInput.focus();
-        return;
-      }
-      if (!itemVal) {
-        showError("لطفاً یکی از ۵ قلم محصول را انتخاب کنید.");
-        orderSelect.focus();
-        return;
-      }
-
-      showDemoSuccess(nameVal, phoneVal, itemVal, noteVal);
-    });
-  }
 })();
 </script>
 </body>
